@@ -2,15 +2,14 @@
 
 Homebrew tap + Sparkle appcast + DMG releases for [Cloister](https://github.com/khy07181/cloister) — a macOS Pomodoro timer.
 
-## Install
+## Moved to the Mac App Store
 
-```sh
-brew tap khy07181/cloister
-# Homebrew 6.0+ requires trusting third-party taps before installing their casks
-brew trust khy07181/cloister
-brew install --cask cloister
-```
+Cloister 1.2 and later are available only on the
+[Mac App Store](https://apps.apple.com/app/id6844333053). This tap and the DMG
+releases stop at 1.1.4 and are deprecated.
 
-The app is a menu bar timer — after install, open it from `/Applications` (first
-launch: right-click ▸ Open) and it lives in the menu bar. It self-updates via
-Sparkle, so `brew upgrade` is not needed for app updates.
+To switch: quit Cloister, `brew uninstall --cask cloister`, then install it from
+the App Store. Your sessions and settings stay on your Mac.
+
+The appcast's last item is a Sparkle *informational update* (no download): it
+tells 1.1.x installs that Cloister has moved and links to the App Store.
