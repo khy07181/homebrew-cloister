@@ -3,6 +3,24 @@
     <channel>
         <title>Cloister</title>
         <item>
+            <title>Cloister has moved to the Mac App Store</title>
+            <link>https://apps.apple.com/app/id6844333053</link>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+            <sparkle:version>202612110000</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:informationalUpdate/>
+            <description><![CDATA[<h3>Cloister has moved to the Mac App Store</h3>
+<p>Cloister 1.2 and later are available only on the Mac App Store. This copy won't receive further updates.</p>
+<ol>
+<li>Quit Cloister and move it from Applications to the Trash. Your sessions and settings are stored separately and are not deleted.</li>
+<li>Install Cloister from the Mac App Store (click <b>Learn More…</b>). It uses the same app identity, so it picks up your existing data and iCloud sync.</li>
+</ol>
+<p>Cloister stays free. Cloister Pro is now a one-time in-app purchase, with Restore Purchase on your other Macs.</p>
+<p>Questions: support@dochigarden.com</p>
+]]></description>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Tue, 06 Oct 2026 13:05:00 +0000</pubDate>
             <sparkle:version>202610061300</sparkle:version>
